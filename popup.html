@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>JavaScript Popup Example</title>
+	<script>
+	function displayDate(){
+		document.getElementById("dateBox").value = Date();
+	}
+	function factorial(){
+		var n = prompt("Enter a number");
+		var fact = 1;
+		for(var i=1;i<=n;i++){
+			fact = fact * i;
+		}
+		alert("Factorial of " + n + " is " + fact);
+	}
+	
+	function multiplication(){
+		var n = prompt("Enter a number");
+		var result="";
+		for(var i=1;i<=10;i++){
+			result += n + " x " + i + " = " + (n*i) + "\n";
+		}
+		alert(result);
+	}
+
+	function sumNumbers(){
+		var n = prompt("Enter how many numbers");
+		var sum = 0;
+		for(var i=1;i<=n;i++){
+			var num = prompt("Enter number " + i);
+			sum += Number(num);
+			var more = confirm("Do you want to add another number?");
+			if(!more)
+				break;
+		}
+		alert("Sum is " + sum);
+	}
+	</script>
+</head>
+
+<body>
+	<h2>Popup Functions</h2>
+	Display Date:<input type="text" id="dateBox">
+	<button onclick="displayDate()">Display Date</button>
+	<br><br>
+
+	<button onclick="factorial()">Factorial</button>
+	<br><br>
+
+	<button onclick="multiplication()">Multiplication Table</button>
+	<br><br>
+
+	<button onclick="sumNumbers()">Sum Numbers</button>
+</body>
+</html>

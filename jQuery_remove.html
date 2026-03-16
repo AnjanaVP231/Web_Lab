@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>jQuery Remove Example</title>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script>
+		$(document).ready(function(){
+		$("#removeBtn").click(function(){
+			$("p").remove();
+		});
+	});
+	</script>
+</head>		
+
+<body>
+	<h2>jQuery remove() Method</h2>
+	<p>This is paragraph 1</p>
+	<p>This is paragraph 2</p>
+	<p>This is paragraph 3</p>
+	<p>This is paragraph 4</p>
+	<button id="removeBtn">Remove all p elements</button>
+</body>
+</html>
