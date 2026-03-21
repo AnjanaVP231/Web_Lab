@@ -11,10 +11,10 @@
 - **html5_form.html** – HTML5 form elements  
 
 ### 🔹 JavaScript & Validation
-- **registration_form_Validation.html** – Form validation using JavaScript  
+- **registration_form_Validation.html** – Form validation using JavaScript
+- **popup.html** – Popup implementation using JavaScript  
 
 ### 🔹 jQuery Programs
 - **jQuery_remove.html** – Demonstrates `remove()` function  
-- **popup.html** – Popup implementation using jQuery  
 
 ---
